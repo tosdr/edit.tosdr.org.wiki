@@ -14,7 +14,7 @@ Previous tool allowed only admins to create classes on the tool. As it was long 
 * Each point is rated by users between 0 and 10. The previous tool allowed a 0 to 100 rating which was far too complicated although it allowed better nuance. On this iteration, the choice has been decided to implement the most simple rating system possible. 
 * Each service has a class from (A to F, excluding E, considering the A to F rating system), that is calculated on the average of the rating the service has. 
 
-** We are very aware that this type of rating has strong limitations and may reflect false positive or false negative. Nonetheless, it reflects the current database. On the first version on this program, we preferred to concentrate ourselves on building a working tool. The rating system can be discussed furthermore. Please contact the team is you have any inquiries. **
+** We are very aware that this type of rating has strong limitations and may reflect false positive or false negative. Nonetheless, it reflects the current database. On the first version on this program, we preferred to concentrate ourselves on building a working tool. The rating system can be discussed furthermore. Please contact the team if you have any inquiries. **
  
 ### Questions? Issues?
 
