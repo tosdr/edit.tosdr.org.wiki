@@ -1,7 +1,7 @@
 Welcome to the phoenix wiki!
 
 
-Phoenix is the the new tool to contribute on ToS;DR. Developped by @piks3l, @madoleary and @KeThien during Le Wagon bootcamp in Brussels in 2017, it aims at tackling the issues of the MeteorJS version. 
+Phoenix is the the new tool to contribute on ToS;DR. Developed by @piks3l, @madoleary and @KeThien during Le Wagon bootcamp in Brussels in 2017, it aims at tackling the issues of the MeteorJS version. 
 
 There a number of difference between this version and the previous. 
 
