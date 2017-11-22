@@ -2,6 +2,12 @@
 
 Phoenix is the the new tool to contribute on ToS;DR. Developed by @piks3l, @madoleary and @KeThien during Le Wagon bootcamp in Brussels in 2017, it aims at tackling the issues of the MeteorJS version. 
 
+**Contact**
+* Contact ToS;DR: team at tosdr.org (general query about the ToS;DR project)
+* Contact Phoenix core dev team: phoenix-core at tosdr.org (specific questions about Phoenix)
+* IRC channel: https://webchat.freenode.net/?channels=#tosdr
+* Twitter: https://twitter.com/tosdr
+
 ## Changes
 There a number of difference between this version and the previous version. 
 
