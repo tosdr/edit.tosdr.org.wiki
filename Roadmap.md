@@ -28,7 +28,7 @@ Phoenix *cannot* be opened to the general public for reviewing terms of service 
 - [x] Approve/reject suggested points as a curator
 - [x] Suggest a case as a contributor (?)
 - [x] Approve/reject suggested cases as a curator
-- [ ] Suggest a service as a contributor
+- [ ] Suggest a service as a contributor (#387)
 - [ ] Approve/reject suggested services as a curator
 - [ ] See consistent ratings between the current tosdr.org and the Phoenix data as a visitor
 
